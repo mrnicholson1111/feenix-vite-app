@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Feenix — Product Studio</title>
+    <meta name="description" content="Feenix — a product studio building brand, product, and experiences." />
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <a class="logo" href="#top">FEENIX</a>
+      <nav class="nav-links">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a class="cta" href="#contact">Start a project</a>
+      </nav>
+      <button class="menu" aria-label="Open menu"><span></span><span></span></button>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Hero">
+        <div class="hero-wrap">
+          <h1 class="hero-title">
+            We <span class="stroke">design</span> & build <br>brands, products, and experiences.
+          </h1>
+          <p class="hero-sub">Strategy • Brand • Product • Motion • Web</p>
+          <div class="hero-ctas">
+            <a href="#work" class="btn">See our work</a>
+            <a href="#contact" class="btn btn-outline">Start a project</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <video class="hero-video" autoplay muted loop playsinline>
+            <source src="https://cdn.coverr.co/videos/coverr-clouds-over-mountains-8494/1080p.mp4" type="video/mp4">
+          </video>
+          <div class="grain"></div>
+        </div>
+      </section>
+
+      <section class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Brands</span><span>Products</span><span>Experiences</span><span>Strategy</span><span>Motion</span>
+          <span>Brands</span><span>Products</span><span>Experiences</span><span>Strategy</span><span>Motion</span>
+        </div>
+      </section>
+
+      <section id="work" class="work section">
+        <div class="section-head">
+          <h2>Selected work</h2>
+          <p>Recent collaborations across tech, culture, and science.</p>
+        </div>
+        <div class="grid">
+          <a class="card" href="#" aria-label="Empiriko case">
+            <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=1200&q=80&auto=format&fit=crop" alt="Biotech imagery"/>
+            <div class="card-meta">
+              <span class="pill">Biotech</span>
+              <h3>Empiriko</h3>
+              <p>Applied metabolomics for diagnostics & decision support.</p>
+            </div>
+          </a>
+          <a class="card" href="#" aria-label="Punkvism case">
+            <img src="https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=1200&q=80&auto=format&fit=crop" alt="Blockchain imagery"/>
+            <div class="card-meta">
+              <span class="pill pill-blue">Web3</span>
+              <h3>Punkvism</h3>
+              <p>Creator rails for art, media, and on-chain experiences.</p>
+            </div>
+          </a>
+          <a class="card" href="#" aria-label="The Giant case">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&q=80&auto=format&fit=crop" alt="Experiential media imagery"/>
+            <div class="card-meta">
+              <span class="pill pill-purple">Experiential</span>
+              <h3>The Giant</h3>
+              <p>Immersive culture format for cities and destinations.</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section id="services" class="services section">
+        <div class="section-head">
+          <h2>What we do</h2>
+          <p>We help founders and teams move from zero to credible traction.</p>
+        </div>
+        <div class="services-grid">
+          <div class="svc">
+            <h3>Brand & Narrative</h3>
+            <p>Positioning, identity, and messaging that compounds.</p>
+          </div>
+          <div class="svc">
+            <h3>Product & Web</h3>
+            <p>Design systems, prototypes, high-perf web and apps.</p>
+          </div>
+          <div class="svc">
+            <h3>Motion & Content</h3>
+            <p>Launch films, micro-interactions, and interactive stories.</p>
+          </div>
+          <div class="svc">
+            <h3>Growth & GTM</h3>
+            <p>Landing pages, funnels, and analytics for learning loops.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about section">
+        <div class="split">
+          <div>
+            <h2>About</h2>
+            <p>Feenix is a lean product studio. We combine strategy, brand, and engineering to ship outcomes quickly—and beautifully.</p>
+            <ul class="bullets">
+              <li>Fast, senior execution</li>
+              <li>Systems over one-offs</li>
+              <li>Clear reporting & handoff</li>
+            </ul>
+          </div>
+          <div class="about-media">
+            <img src="https://images.unsplash.com/photo-1551836022-4c4c79ecde51?w=1200&q=80&auto=format&fit=crop" alt="Studio workbench"/>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact section">
+        <div class="section-head">
+          <h2>Start a project</h2>
+          <p>Tell us about your goals—timeline, scope, and outcomes.</p>
+        </div>
+        <form class="contact-form" name="contact" method="POST" data-netlify="true">
+          <input type="hidden" name="form-name" value="contact" />
+          <div class="field">
+            <label>Name</label>
+            <input type="text" name="name" required/>
+          </div>
+          <div class="field">
+            <label>Email</label>
+            <input type="email" name="email" required/>
+          </div>
+          <div class="field">
+            <label>What are you building?</label>
+            <textarea name="message" rows="5" required></textarea>
+          </div>
+          <button class="btn" type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© <span id="year"></span> Feenix Studio</span>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="assets/js/app.js" defer></script>
+  </body>
+</html>
